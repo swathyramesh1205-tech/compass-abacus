@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #1c2833;
+  font-family: Georgia, serif;
+  color: #f3e5c8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game-container {
+  text-align: center;
+}
+
+.game-title {
+  margin: 0 0 14px 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+#gamecanvas {
+  background-color: #f2e2be;
+  border: 6px solid #5c3d24;
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  display: block;
+}
