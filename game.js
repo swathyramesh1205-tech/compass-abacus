@@ -1,20 +1,20 @@
-// Get the canvas element and its 2D drawing context
+// Get the canvas element and create its 2D context
 const canvas = document.getElementById("gamecanvas");
 const ctx = canvas.getContext("2d");
 
-// Draw a simple sea-chart parchment welcome screen
-function drawInitialChart() {
+// Set the canvas width and height
+canvas.width = 900;
+canvas.height = 560;
+
+// Draw a simple background and heading
+function drawCanvasSetup() {
   ctx.fillStyle = "#f2e2be";
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-  ctx.strokeStyle = "#8b6b43";
-  ctx.lineWidth = 3;
-  ctx.strokeRect(16, 16, canvas.width - 32, canvas.height - 32);
-
   ctx.fillStyle = "#3e2714";
-  ctx.font = "22px Georgia, serif";
+  ctx.font = "bold 26px Georgia, serif";
   ctx.textAlign = "center";
-  ctx.fillText("Sea Chart Ready", canvas.width / 2, canvas.height / 2);
+  ctx.fillText("G1388: Compass Abacus", canvas.width / 2, 48);
 }
 
-drawInitialChart();
+drawCanvasSetup();
